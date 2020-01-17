@@ -1,9 +1,12 @@
 Esercitazioni Creazione Thread
+
 PRIMO ESERCIZIO: “CIAOHIHELLO”
+
 1.Creazione di due Thread: L'obiettivo è realizzare due classi che estendono la classe
 Thread, la classe Hi e la classe Hello. Il metodo "run" di entrambe le classi stampano 10
 volte "Hi" ed "Hello", ma durante l’esecuzione dei due thread si può notare che le due
 parole vengono stampate casualmente e non in ordine.
+
 2.Creazione di più Thread con una sola classe: L'obiettivo è realizzare una classe che
 estende la classe Thread, la classe Say. In questa classe si fa passare la variabile
 "cosaDire", in modo da creare oggetti sempre diversi. Nel main, infatti, si creano 3
@@ -11,7 +14,9 @@ oggetti che passano parole diverse, "HI", "Hello" e "Ciao". Questo esercizio mos
 si possono creare più thread con una sola classe. Tuttavia, l'ordine e il tempo di
 esecuzione sono comunque indefiniti (Come nel punto 1, senza un ordine, ma in
 modo casuale).
+
 SECONDO ESERCIZIO:”INC1000”
+
 3.Conflitto tra thread: L'obiettivo è realizzare una classe “Inc1000” che estende la
 classe Thread e che incrementa una variabile public static "count", quindi di classe, di
 un'unità per millisecondo, fino ad arrivare a 1000. Si avviano poi due thread di tipo
